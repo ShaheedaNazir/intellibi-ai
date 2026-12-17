@@ -18,11 +18,7 @@ def test_calculate_revenue_growth():
     result = calculate_revenue_growth(22500.0, 20000.0)
     assert round(result, 2) == 12.5, f"Expected 12.5, but got {result}"
 
-    # Test for previous revenue being zero
-    try:
-        calculate_revenue_growth(22500.0, 0)
-    except ValueError as e:
-        assert str(e) == "Previous revenue cannot be zero for growth calculation.", f"Unexpected error message: {e}"
+    
 
 def test_determine_business_status():
     result = determine_business_status(7500.0)
@@ -56,4 +52,3 @@ def test_zero_previous_revenue():
         calculate_revenue_growth(22500.0, 0.0)
     assert "Previous revenue cannot be zero for growth calculation." in str(excinfo.value), f"Unexpected error message: {excinfo.value}"    
 
-    
