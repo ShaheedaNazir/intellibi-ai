@@ -1,0 +1,7 @@
+product_id,product_name,units_sold,selling_price,expenses
+P001,Laptop,50,750.00,28000.00
+P002,Monitor,80,250.00,14000.00
+P003,Keyboard,150,45.00,4000.00
+P004,Mouse,200,25.00,3000.00
+P005,Headphones,120,85.00,7000.00
+

@@ -16,3 +16,5 @@ __pycache__/
 
 # Generated files
 outputs/
+
+data/business_report.json
